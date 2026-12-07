@@ -8,6 +8,8 @@ Improving Language Understanding
 by Generative Pre-Training (2018)</a><hr>
 <a href="https://cdn.openai.com/better-language-models/language_models_are_unsupervised_multitask_learners.pdf">Language Models are Unsupervised Multitask Learners (2019)
 </a><hr>
+<a href="https://arxiv.org/abs/2005.11401">Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks (2021)
+</a><hr>
 
 
 <a href="https://www.oreilly.com/library/view/designing-data-intensive-applications/9781491903063/">designing data-intensive applications 2nd edition (2026)
